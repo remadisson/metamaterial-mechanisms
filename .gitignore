@@ -5,3 +5,8 @@ node_modules
 simulation/src/**/bin
 simulation/src/**/*.json
 obj
+
+# native simulation backend
+.venv/
+__pycache__/
+*.pyc
